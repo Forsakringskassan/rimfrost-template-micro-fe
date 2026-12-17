@@ -53,6 +53,16 @@ bygga en ny regel-mikrofrontend i Rimfrost-plattformen: en fungerande module fed
   komponenter, tillståndshantering och integrationsanrop, som ett team kan följa för nya
   mikrofrontends.
 
+### TMFE-NFR-02 — FKUI-version och delade beroenden
+
+- **TMFE-NFR-02.1** Mallen ska ange alla `@fkui/*`-paket med exakt samma version som
+  handläggarportalen (i dag `6.65.0`) och `vue` `^3.5.40`, så att en ny mikrofrontend byggs
+  och testas mot den version som körs i portalen.
+- **TMFE-NFR-02.2** module federation-konfigurationen ska dela `@fkui/vue` som singleton med
+  `requiredVersion` `^6.65.0`.
+- **TMFE-NFR-02.3** Exempelkomponentens `FButton` ska ange `size` och `variant`, som FKUI
+  kräver sedan 6.52.
+
 ---
 
 ## API-gränssnitt (översikt)
