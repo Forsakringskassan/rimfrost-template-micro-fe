@@ -17,7 +17,7 @@
       <p v-if="error" class="error-message">{{ error }}</p>
       <h2>Handläggnings-ID: {{ handlaggningId }}</h2>
       <p>Räknare: {{ count }}</p>
-    <FButton @click="productStore.increaseCount">Öka räknare</FButton>
+    <FButton size="medium" variant="primary" @click="productStore.increaseCount">Öka räknare</FButton>
   </div>
 </template>
 
