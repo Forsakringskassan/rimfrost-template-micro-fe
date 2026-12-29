@@ -283,8 +283,8 @@ federation({
   manifest: true,                 // Generates mf-manifest.json for runtime loading
   publicPath: "auto",             // Resolves asset URLs relative to mf-manifest.json
   shared: {
-    vue: { singleton: true, requiredVersion: "^3.5.0" },
-    "@fkui/vue": { singleton: true, requiredVersion: "^6.0.0" },
+    vue: { singleton: true, requiredVersion: "^3.5.40" },
+    "@fkui/vue": { singleton: true, requiredVersion: "^6.65.0" },
     pinia: { singleton: true, requiredVersion: "^3.0.0" },
   },
 }),
@@ -320,8 +320,8 @@ Libraries listed under `shared` are shared between the host and your micro front
 
 ```typescript
 shared: {
-  vue: { singleton: true, requiredVersion: "^3.5.0" },
-  "@fkui/vue": { singleton: true, requiredVersion: "^6.0.0" },
+  vue: { singleton: true, requiredVersion: "^3.5.40" },
+  "@fkui/vue": { singleton: true, requiredVersion: "^6.65.0" },
   pinia: { singleton: true, requiredVersion: "^3.0.0" },
 }
 ```
@@ -620,7 +620,7 @@ Here's a minimal example to get you started:
      <div v-else>
        <h2>{{ taskData?.title }}</h2>
        <p>{{ taskData?.description }}</p>
-       <FButton>Complete Task</FButton>
+       <FButton size="medium" variant="primary">Complete Task</FButton>
      </div>
    </template>
    

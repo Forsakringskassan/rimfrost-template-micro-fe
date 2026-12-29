@@ -15,4 +15,25 @@ describe("ExampleComponent", () => {
 
     expect(wrapper.find("h2").text()).toBe("Handläggnings-ID: abc-123");
   });
+
+  it("renders the button as a medium primary FKUI button", () => {
+    const wrapper = mount(ExampleComponent, {
+      props: { handlaggningId: "abc-123" },
+    });
+
+    const button = wrapper.find("button");
+    expect(button.classes()).toEqual(
+      expect.arrayContaining(["button", "button--primary", "button--medium"]),
+    );
+  });
+
+  it("increases the counter when the button is clicked", async () => {
+    const wrapper = mount(ExampleComponent, {
+      props: { handlaggningId: "abc-123" },
+    });
+
+    await wrapper.find("button").trigger("click");
+
+    expect(wrapper.text()).toContain("Räknare: 1");
+  });
 });
