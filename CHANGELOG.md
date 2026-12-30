@@ -2,6 +2,29 @@
 
 Changelog of rimfrost-template-micro-fe.
 
+## 2.2.0 (2026-12-29)
+
+### Features
+
+-  upgrade FKUI to 6.65.0 and vue to ^3.5.40 (FKPOC-1643) ([2fb4e](https://github.com/Forsakringskassan/rimfrost-template-micro-fe/commit/2fb4e713df24373) LisaWedin_Ductus)  
+
+### Bug Fixes
+
+-  address review comments (FKPOC-1643) ([49140](https://github.com/Forsakringskassan/rimfrost-template-micro-fe/commit/491401f8ef9d970) LisaWedin_Ductus)  
+
+### Dependency updates
+
+- lock file maintenance (#33) ([048da](https://github.com/Forsakringskassan/rimfrost-template-micro-fe/commit/048da075a5f1730) renovate[bot])  
+- update dependency @types/node to ^24.19.4 (#45) ([7f6b1](https://github.com/Forsakringskassan/rimfrost-template-micro-fe/commit/7f6b1ba4393ff6b) renovate[bot])  
+- update dependency vue-tsc to ^3.4.1 (#44) ([f520f](https://github.com/Forsakringskassan/rimfrost-template-micro-fe/commit/f520f25c70eaa7e) renovate[bot])  
+- update dependency @vitejs/plugin-vue to ^6.1.0 (#43) ([f5c17](https://github.com/Forsakringskassan/rimfrost-template-micro-fe/commit/f5c17112ab699cb) renovate[bot])  
+- update dependency @types/node to ^24.19.2 (#41) ([3adea](https://github.com/Forsakringskassan/rimfrost-template-micro-fe/commit/3adeac6a221f334) renovate[bot])  
+- update dependency @module-federation/vite to ^1.25.0 (#40) ([0c625](https://github.com/Forsakringskassan/rimfrost-template-micro-fe/commit/0c625ffa9fc628e) renovate[bot])  
+### Other changes
+
+
+## rimfrost-1_3 (2026-11-23)
+
 ## 2.1.0 (2026-11-21)
 
 ### Features
